@@ -9,7 +9,7 @@
       "go-shfmt ==3.14.*",
       "mypy ==2.4.*",
       "pip",
-      "pydantic ==2.14.*",
+      "pydantic <3,==2.14.*,>=2.14",
       "pytest ==9.1.*",
       "pytest-cov ==7.1.*",
       "pytest-randomly ==5.0.*",
