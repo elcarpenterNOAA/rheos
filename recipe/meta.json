@@ -26,6 +26,7 @@
     ],
     "run": [
       "docstring_parser >=0.18.0",
+      "pydantic >=2.14,<3",
       "python >=3.11,<3.16",
       "uwtools >=2.22.0"
     ]

@@ -19,6 +19,7 @@ requirements:
     - setuptools
   run:
     - docstring_parser >=0.18.0
+    - pydantic >=2.14,<3
     - python >={{ pymin }},<3.16
     - uwtools >=2.22.0 # provides iotaa
 test:

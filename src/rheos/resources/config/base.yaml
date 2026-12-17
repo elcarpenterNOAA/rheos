@@ -1,5 +1,8 @@
 app:
   bindir: /path/to/executables
+  cycle_frequency: 6
+  first_cycle: !datetime '{{ cycle }}'
+  last_cycle: !datetime '{{ cycle }}'
   rundir: /path/to/run/{{ time.yyyymmdd }}/{{ time.hh }}
 data:
   files_to_copy:
